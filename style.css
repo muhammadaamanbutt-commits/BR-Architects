@@ -1,0 +1,94 @@
+.herosection {
+  background-image: url(./Assets/Images/bg\ img.jpg);
+  background-size: cover;
+  padding: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.herosection #br {
+  background-color: rgba(0, 0, 0, 0.749);
+  background-blend-mode: overlay;
+  padding: 10px 15px;
+  margin-right: 6px;
+}
+
+.projectboxes span {
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  position: absolute;
+  left: 0;
+}
+
+.projectsbox1 {
+  position: relative;
+  height: 200px;
+  width: 347px;
+  background-image: url(./Assets/Images/houseimg.jpg);
+  background-size: cover;
+  z-index: -1;
+}
+
+.projectsection {
+  padding: 30px;
+}
+
+.faqheader {
+  text-align: center;
+}
+
+.faqsection {
+  padding: 30px;
+  background: #003d37;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 61, 55, 1) 26%,
+    rgba(0, 104, 117, 1) 93%
+  );
+  color: white;
+}
+
+.aboutsection {
+  padding: 30px;
+}
+
+.card-body .btn {
+  width: 100%;
+  background-color: rgb(202, 202, 202);
+  border-radius: 0;
+}
+
+.contactsection {
+  text-align: center;
+  padding: 30px;
+  background: #003d37;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 61, 55, 1) 26%,
+    rgba(0, 104, 117, 1) 93%
+  );
+}
+
+.contactheader {
+    color: white;
+}
+
+.btn-primary {
+    width: 100%;
+}
+
+.lastimg {
+    padding: 45px 30px;
+}
+
+footer {
+    background-color: rgb(40, 40, 40);
+    color: white;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
