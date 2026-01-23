@@ -31,17 +31,37 @@
 }
 
 .projectsbox1 {
+  margin: 0 !important;
   position: relative;
   height: 200px;
-  max-width: 100%;
+  max-width: 22%;
   background-image: url(./Assets/Images/houseimg.jpg);
   background-size: cover;
   z-index: -1;
 }
 
-.projectsection {
-  padding: 5vh 5vw;
+.projectboxes {
+  padding: 50px;
 }
+
+.projectsection {
+  /* background-color: rgb(130, 88, 88) !important; */
+  padding: 30px;
+}
+
+@media screen and (max-width: 1361px) {
+  .projectsbox1 {
+    max-width: 100%;
+  }
+
+  .projectboxes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+  }
+}
+
 
 .faqheader {
   text-align: center;
@@ -50,11 +70,9 @@
 .faqsection {
   padding: 30px;
   background: #003d37;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 61, 55, 1) 26%,
-    rgba(0, 104, 117, 1) 93%
-  );
+  background: linear-gradient(90deg,
+      rgba(0, 61, 55, 1) 26%,
+      rgba(0, 104, 117, 1) 93%);
   color: white;
 }
 
@@ -77,30 +95,28 @@
   text-align: center;
   padding: 30px;
   background: #003d37;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 61, 55, 1) 26%,
-    rgba(0, 104, 117, 1) 93%
-  );
+  background: linear-gradient(90deg,
+      rgba(0, 61, 55, 1) 26%,
+      rgba(0, 104, 117, 1) 93%);
 }
 
 .contactheader {
-    color: white;
+  color: white;
 }
 
 .btn-primary {
-    width: 100%;
+  width: 100%;
 }
 
 .lastimg {
-    padding: 45px 30px;
+  padding: 45px 30px;
 }
 
 footer {
-    background-color: rgb(40, 40, 40);
-    color: white;
-    padding: 2px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  background-color: rgb(40, 40, 40);
+  color: white;
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
