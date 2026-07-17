@@ -2,400 +2,463 @@
 <html lang="en">
 
 <head>
-  <title>BR Architects</title>
+  <title>BR Architects — Designing Spaces, Building Dreams</title>
   <link rel="icon" type="image/x-icon" href="./Assets/Images/BR Architects favicon.png">
-  <!-- Required meta tags -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description"
+    content="BR Architects — Award-winning architecture firm specializing in residential and commercial design. From concept to construction, we create spaces that inspire." />
 
-  <!-- AOS Animation -->
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- AOS -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 
-  <!-- Bootstrap CSS v5.2.1 -->
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    crossorigin="anonymous" />
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
   <header>
-    <!-- place navbar here -->
-    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
-      <div class="container-fluid" data-aos="fade-down">
-        <a class="navbar-brand" href="#"><img src="./Assets/Images/logo.png" alt="" /></a>
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNav">
+      <div class="container-fluid px-4 px-lg-5" data-aos="fade-down">
+        <a class="navbar-brand" href="#home">
+          <img src="./Assets/Images/logo.png" alt="BR Architects Logo" class="nav-logo" />
+        </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
           aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
-
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">PROJECTS</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">ABOUT</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">CONTACT</a>
-            </li>
+            <li class="nav-item"><a class="nav-link active" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
+
   <main>
-    <!-- Hero section -->
-    <div class="herosection" data-aos="fade-down">
-      <span id="br">
-        <h1>BR</h1>
-      </span><span id="architects">
-        <h1>Architects</h1>
-      </span>
-    </div>
-    <!-- ................ -->
+    <!-- Hero Section -->
+    <section id="home" class="herosection" data-aos="fade-down">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-title-wrapper">
+          <span id="br">
+            <h1>BR</h1>
+          </span>
+          <span id="architects">
+            <h1>Architects</h1>
+          </span>
+        </div>
+        <p class="hero-tagline" data-aos="fade-up" data-aos-delay="400">Designing Spaces, Building Dreams</p>
+        <a href="#projects" class="hero-cta btn" data-aos="fade-up" data-aos-delay="600">Explore Our Work</a>
+      </div>
+    </section>
 
     <!-- Projects Section -->
-
-    <div class="projectsection">
-      <div>
-        <h2 data-aos="fade-right ">Projects</h2>
-      </div>
-
-      <hr />
-
-      <div>
-        <div class="container-fluid">
-          <div class="row projectboxes gap-5" data-aos="fade-down">
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
+    <section id="projects" class="projectsection">
+      <div class="container-fluid px-4 px-lg-5">
+        <div data-aos="fade-right">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">A selection of our recent architectural works — each crafted with precision,
+            passion, and purpose.</p>
+        </div>
+        <hr class="section-divider" />
+        <div class="row projectboxes g-4" data-aos="fade-down">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.garden.eco%2Fwp-content%2Fuploads%2F2025%2F06%2Fimage0_summer-house-design-ideas_summer-house-design-ideas-1020x680.jpg&f=1&nofb=1&ipt=861d518180ad9a1142d013dcafa4a0c38fdbeae79cd57e132788513e56c00923');">
               <span>Summer House</span>
+              <div class="project-overlay">
+                <p>A light-filled retreat blending indoor comfort with natural surroundings.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80');">
               <span>Brick House</span>
+              <div class="project-overlay">
+                <p>Timeless masonry construction with warm, earthy tones and modern lines.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80');">
               <span>Renovated</span>
+              <div class="project-overlay">
+                <p>Breathing new life into heritage structures with contemporary design.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Farchipro.co.nz%2Fimages%2Fcdn-images%2Fwidth%253D3840%252Cquality%253D80%2Fimages%2Fs1%2Fproject%2Frural-estate-lifestyle%2FSMADrummondsDJI0824.jpg%2FeyJlZGl0cyI6W3sidHlwZSI6InpwY2YiLCJvcHRpb25zIjp7ImJveFdpZHRoIjoyODgwLCJib3hIZWlnaHQiOjE4NTYsIndhdGVybWFyayI6eyJ0ZXh0IjoiTGlnaHRzdHlsZSBwaG90b2dyYXBoeSIsImZvbnRTaXplIjoyNH0sImNvdmVyIjp0cnVlLCJ6b29tV2lkdGgiOjMzMDMsInNjcm9sbFBvc1giOjUwLCJzY3JvbGxQb3NZIjo1MCwiYmFja2dyb3VuZCI6InJnYigxNjYsMTk4LDIzOSkiLCJmaWx0ZXIiOjB9fSx7InR5cGUiOiJmbGF0dGVuIiwib3B0aW9ucyI6eyJiYWNrZ3JvdW5kIjoiI2ZmZmZmZiJ9fV0sInF1YWxpdHkiOjg3LCJ0b0Zvcm1hdCI6ImpwZyJ9&f=1&nofb=1&ipt=17411b21848e67b551c2ed12a37b6378869ac1db51b2305c9ac98a94e0340c92');">
               <span>Barn House</span>
+              <div class="project-overlay">
+                <p>Rustic charm meets modern minimalism in this countryside dwelling.</p>
+              </div>
             </div>
           </div>
-
-          <div class="row mt-4 projectboxes gap-5" data-aos="fade-down">
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
-              <span>Summer House</span>
+        </div>
+        <div class="row mt-2 projectboxes g-4" data-aos="fade-down">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80');">
+              <span>Glass Villa</span>
+              <div class="project-overlay">
+                <p>Floor-to-ceiling glass walls dissolving the boundary between inside and out.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
-              <span>Brick House</span>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=800&q=80');">
+              <span>Stone Cottage</span>
+              <div class="project-overlay">
+                <p>Natural stone facades paired with cozy, energy-efficient interiors.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
-              <span>Renovated</span>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F030%2F591%2F773%2Flarge_2x%2Finterior-of-a-trendy-urban-loft-with-high-ceilings-exposed-brick-walls-and-industrial-inspired-decor-combining-modern-aesthetics-with-an-edgy-urban-vibe-generative-ai-photo.jpeg&f=1&nofb=1&ipt=0497e61140c13d924efa9dba8b14fba93079fcb860e9b527b7ac8e3fd82e556d');">
+              <span>Urban Loft</span>
+              <div class="project-overlay">
+                <p>Industrial-chic conversion maximizing space in the heart of the city.</p>
+              </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3 mb-4 projectsbox1">
-              <span>Barn House</span>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="projectsbox1"
+              style="background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F2b%2F57%2Fba%2F2b57ba21e237278196ff57c2f83115e2.jpg&f=1&nofb=1&ipt=ef660bdf69d5ced0e203893e368ec780df05d7d2f055b24aeaa1730a2ded1467');">
+              <span>Lake House</span>
+              <div class="project-overlay">
+                <p>Serene waterfront living with sustainable design at its core.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Faq section -->
-
-    <div class="faqsection">
-      <div class="faqheader" data-aos="fade-down">
-        <h2>FAQs</h2>
-        <hr />
-        <p>
-          These classes control
-          the overall appearance, as well as the showing and hiding via
-          CSS transitions.
-        </p>
-      </div>
-      <div class="accordion" id="accordionExample" data-aos="fade-down">
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
-              aria-expanded="true" aria-controls="collapseOne">
-              Question #1
-            </button>
-          </h2>
-          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the first item’s accordion body.</strong> It is
-              shown by default, until the collapse plugin adds the appropriate
-              classes that we use to style each element. These classes control
-              the overall appearance, as well as the showing and hiding via
-              CSS transitions. You can modify any of this with custom CSS or
-              overriding our default variables. It’s also worth noting that
-              just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+    <!-- FAQ Section -->
+    <section id="faq" class="faqsection">
+      <div class="container px-4 px-lg-5">
+        <div class="faqheader" data-aos="fade-down">
+          <h2 class="section-title-light">Frequently Asked Questions</h2>
+          <hr class="section-divider-light" />
+          <p class="faq-intro">Everything you need to know about working with BR Architects. Still have questions? Reach
+            out to our team.</p>
+        </div>
+        <div class="accordion accordion-flush custom-accordion" id="accordionExample" data-aos="fade-down">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                What services does BR Architects offer?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                We offer a full range of architectural services including conceptual design, 3D modelling, construction
+                documentation, project management, interior design consultation, and sustainable design solutions. From
+                initial site analysis to final handover, we are with you every step of the way.
+              </div>
             </div>
           </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-              Question #2
-            </button>
-          </h2>
-          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the second item’s accordion body.</strong> It is
-              hidden by default, until the collapse plugin adds the
-              appropriate classes that we use to style each element. These
-              classes control the overall appearance, as well as the showing
-              and hiding via CSS transitions. You can modify any of this with
-              custom CSS or overriding our default variables. It’s also worth
-              noting that just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                How long does a typical project take from start to finish?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Project timelines vary based on scope and complexity. A residential renovation typically takes 4 to 8
+                months, while new construction projects range from 10 to 18 months. Commercial projects can span 12 to
+                24 months. We provide a detailed timeline during the initial consultation phase.
+              </div>
             </div>
           </div>
-        </div>
-
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-              Question #3
-            </button>
-          </h2>
-          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the third item’s accordion body.</strong> It is
-              hidden by default, until the collapse plugin adds the
-              appropriate classes that we use to style each element. These
-              classes control the overall appearance, as well as the showing
-              and hiding via CSS transitions. You can modify any of this with
-              custom CSS or overriding our default variables. It’s also worth
-              noting that just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Do you incorporate sustainable and eco-friendly materials?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Absolutely. Sustainability is at the core of our design philosophy. We prioritise locally sourced
+                materials, energy-efficient systems, passive solar design, rainwater harvesting, and green building
+                certifications. Every project is evaluated for its environmental impact from day one.
+              </div>
             </div>
           </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-              Question #4
-            </button>
-          </h2>
-          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the third item’s accordion body.</strong> It is
-              hidden by default, until the collapse plugin adds the
-              appropriate classes that we use to style each element. These
-              classes control the overall appearance, as well as the showing
-              and hiding via CSS transitions. You can modify any of this with
-              custom CSS or overriding our default variables. It’s also worth
-              noting that just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                What is your pricing structure?
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Our fees are tailored to each project's unique requirements. We offer fixed-fee, percentage-based, and
+                hourly billing models. A typical residential project fee ranges from 8 to 15 percent of the total
+                construction cost. We provide a transparent, itemised quote after the initial consultation — no hidden
+                costs.
+              </div>
             </div>
           </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-              Question #5
-            </button>
-          </h2>
-          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the third item’s accordion body.</strong> It is
-              hidden by default, until the collapse plugin adds the
-              appropriate classes that we use to style each element. These
-              classes control the overall appearance, as well as the showing
-              and hiding via CSS transitions. You can modify any of this with
-              custom CSS or overriding our default variables. It’s also worth
-              noting that just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                Can you handle both residential and commercial projects?
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Yes. Our portfolio spans private residences, multi-family housing, office complexes, retail spaces, and
+                hospitality venues. Our team includes specialists in each sector, ensuring that every project benefits
+                from deep domain expertise and tailored design solutions.
+              </div>
             </div>
           </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-              Question #6
-            </button>
-          </h2>
-          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              <strong>This is the third item’s accordion body.</strong> It is
-              hidden by default, until the collapse plugin adds the
-              appropriate classes that we use to style each element. These
-              classes control the overall appearance, as well as the showing
-              and hiding via CSS transitions. You can modify any of this with
-              custom CSS or overriding our default variables. It’s also worth
-              noting that just about any HTML can go within the
-              <code>.accordion-body</code>, though the transition does limit
-              overflow.
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                How do we get started with a new project?
+              </button>
+            </h2>
+            <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Simply reach out through our contact form below or call us directly. We'll schedule a complimentary
+                45-minute consultation to understand your vision, site, budget, and timeline. From there, we prepare a
+                tailored proposal within 5 business days. Let's build something extraordinary together.
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- About section -->
+    <!-- About Section -->
+    <section id="about" class="aboutsection">
+      <div class="container px-4 px-lg-5">
+        <div data-aos="fade-right">
+          <h2 class="section-title">About</h2>
+          <hr class="section-divider" />
+          <p class="about-text">
+            At BR Architects, we believe that architecture is more than just construction; it is the art of creating
+            spaces that resonate with the environment and the people who inhabit them. Established as a versatile design
+            firm, our history is built on a foundation of professional duty and an unwavering commitment to excellence.
+            Our practice is dedicated to delivering high-quality architectural solutions, ensuring that every project —
+            from conceptual sketches to final construction — adheres to the highest industry standards.
+          </p>
+        </div>
 
-    <div class="aboutsection" data-aos="fade-right">
-      <h1>About</h1>
-      <hr />
-      <p>
-        At BR Architects, we believe that architecture is more than just construction; it is the art of creating spaces
-        that
-        resonate with the environment and the people who inhabit them. Established as a versatile design firm, our
-        history is
-        built on a foundation of professional duty and an unwavering commitment to excellence. Our practice is dedicated
-        to
-        delivering high-quality architectural solutions, ensuring that every project—from conceptual sketches to final
-        construction—adheres to the highest industry standards.
-      </p>
-    </div>
+        <!-- Stats Section -->
+        <div class="row stats-row g-4 mt-3" data-aos="fade-up">
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <h3 class="stat-number" data-target="150">0</h3>
+              <p class="stat-label">Projects Completed</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <h3 class="stat-number" data-target="20">0</h3>
+              <p class="stat-label">Years of Experience</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <h3 class="stat-number" data-target="50">0</h3>
+              <p class="stat-label">Happy Clients</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <h3 class="stat-number" data-target="15">0</h3>
+              <p class="stat-label">Design Awards</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <!-- Card section -->
-
-    <div class="container-fluid" data-aos="fade-down">
-      <div class="row">
-        <div class="col">
-          <div class="card">
-            <img src="./Assets/Images/man.jpg" alt="" class="img-fluid card-img-top col-12 col-md-6 col-lg-3" />
+    <!-- Team Section -->
+    <div class="container-fluid px-4 px-lg-5 mb-5" data-aos="fade-down">
+      <div class="row g-4 team-row">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card team-card">
+            <img src="./Assets/Images/man.jpg" alt="John Doe" class="card-img-top team-img" />
             <div class="card-body">
               <h2>John Doe</h2>
-              <p>CEO & Founder</p>
-              <p>
-                With over 20 years of industry experience, John founded BR Architects on the principles of structural
-                integrity and
-                modern aesthetics. He oversees the firm's creative direction, ensuring every Brick House and Summer
-                House project meets
-                our high standards of excellence.
-              </p>
-              <div class="btn">Contact</div>
+              <p class="team-role">CEO &amp; Founder</p>
+              <p class="team-bio">With over 20 years of industry experience, John founded BR Architects on the
+                principles of structural integrity and modern aesthetics. He oversees the firm's creative direction,
+                ensuring every project meets our high standards of excellence.</p>
+              <div class="btn team-btn">Contact</div>
             </div>
           </div>
         </div>
-        <div class="col">
-          <div class="card">
-            <img src="./Assets/Images/man2.jpg" alt="" class="img-fluid card-img-top col-12 col-md-6 col-lg-3" />
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card team-card">
+            <img src="./Assets/Images/man2.jpg" alt="Jane Smith" class="card-img-top team-img" />
             <div class="card-body">
               <h2>Jane Smith</h2>
-              <p>Senior Architect & Design Lead</p>
-              <p>
-                Jane specialises in the Renovated project category, transforming dated structures into contemporary
-                masterpieces. Her
-                approach focuses on "faucibus vestibulum"—creating a strong foundational core while integrating
-                sustainable materials
-                into modern layouts.
-              </p>
-              <div class="btn">Contact</div>
+              <p class="team-role">Senior Architect &amp; Design Lead</p>
+              <p class="team-bio">Jane specialises in renovation and adaptive reuse, transforming dated structures into
+                contemporary masterpieces. Her approach focuses on creating a strong foundational core while integrating
+                sustainable materials into modern layouts.</p>
+              <div class="btn team-btn">Contact</div>
             </div>
           </div>
         </div>
-        <div class="col">
-          <div class="card">
-            <img src="./Assets/Images/man3.avif" alt="" class="img-fluid card-img-top col-12 col-md-6 col-lg-3" />
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card team-card">
+            <img src="./Assets/Images/man3.avif" alt="Michael Chen" class="card-img-top team-img" />
             <div class="card-body">
               <h2>Michael Chen</h2>
-              <p>Structural Engineer</p>
-              <p>
-                Michael is the technical backbone behind our Barn House series. He ensures that our "pellentesque
-                elementum" (design
-                elements) are not only visually stunning but also structurally sound and environmentally efficient for
-                long-term
-                durability.
-              </p>
-              <div class="btn">Contact</div>
+              <p class="team-role">Structural Engineer</p>
+              <p class="team-bio">Michael is the technical backbone behind our Barn House series. He ensures that our
+                design elements are not only visually stunning but also structurally sound and environmentally efficient
+                for long-term durability.</p>
+              <div class="btn team-btn">Contact</div>
             </div>
           </div>
         </div>
-        <div class="col">
-          <div class="card">
-            <img src="./Assets/Images/woman.png" alt="" class="img-fluid card-img-top col-12 col-md-6 col-lg-3" />
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card team-card">
+            <img src="./Assets/Images/woman.png" alt="Sarah Williams" class="card-img-top team-img" />
             <div class="card-body">
               <h2>Sarah Williams</h2>
-              <p>Project Manager</p>
-              <p>
-                Sarah bridges the gap between client vision and architectural execution. She is your primary point of
-                contact for your
-                "next project," guiding you through the planning and construction phases of your Summer House or bespoke
-                residential
-                build.
-              </p>
-              <div class="btn">Contact</div>
+              <p class="team-role">Project Manager</p>
+              <p class="team-bio">Sarah bridges the gap between client vision and architectural execution. She is your
+                primary point of contact, guiding you through the planning and construction phases of your residential
+                or commercial build.</p>
+              <div class="btn team-btn">Contact</div>
             </div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Contact section -->
-
-    <div class="contactsection">
-      <div class="contactheader" data-aos="fade-down">
-        <h2>Contact</h2>
-        <hr />
-        <p>Lets get in touch and talk about your next project.</p>
-      </div>
-
-      <div class="row g-3 mb-3" data-aos="fade-down">
-        <div class="col">
-          <input type="text" class="form-control" placeholder="First name" aria-label="First name" />
+    <!-- Contact Section -->
+    <section id="contact" class="contactsection">
+      <div class="container px-4 px-lg-5">
+        <div class="contactheader" data-aos="fade-down">
+          <h2 class="section-title-light">Contact</h2>
+          <hr class="section-divider-light" />
+          <p class="contact-intro">Let's get in touch and talk about your next project.</p>
         </div>
-        <div class="col">
-          <input type="text" class="form-control" placeholder="Last name" aria-label="Last name" />
-        </div>
+        <form id="contactForm" class="contact-form" data-aos="fade-down" novalidate>
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control custom-input" id="firstName" placeholder="First name"
+                aria-label="First name" required />
+              <div class="invalid-feedback">Please enter your first name.</div>
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control custom-input" id="lastName" placeholder="Last name"
+                aria-label="Last name" required />
+              <div class="invalid-feedback">Please enter your last name.</div>
+            </div>
+          </div>
+          <div class="form-floating mb-3 custom-floating">
+            <input type="email" class="form-control custom-input" id="emailInput" placeholder="name@example.com"
+              required />
+            <label for="emailInput">Email address</label>
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+          <div class="form-floating mb-3 custom-floating">
+            <select class="form-select custom-input" id="projectType" required>
+              <option value="" selected disabled>Select project type</option>
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="renovation">Renovation</option>
+              <option value="interior">Interior Design</option>
+              <option value="consultation">Consultation Only</option>
+            </select>
+            <label for="projectType">Project Type</label>
+          </div>
+          <div class="form-floating mb-3 custom-floating">
+            <textarea class="form-control custom-input" placeholder="Leave a comment here" id="messageInput"
+              style="height: 120px" required></textarea>
+            <label for="messageInput">Tell us about your project</label>
+            <div class="invalid-feedback">Please tell us a bit about your project.</div>
+          </div>
+          <button type="submit" class="btn btn-contact" id="submitBtn">Send Message</button>
+          <div id="formSuccess" class="form-success">
+            <div class="success-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.5 10.5l-3-3-1 1 4 4 7-7-1-1-6 6z" />
+              </svg>
+            </div>
+            <p>Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.</p>
+          </div>
+        </form>
       </div>
+    </section>
 
-      <div class="form-floating mb-3" data-aos="fade-down">
-        <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" />
-        <label for="floatingInput">Email address</label>
-      </div>
-      <div class="form-floating mb-3" data-aos="fade-down">
-        <input type="password" class="form-control" id="floatingPassword" placeholder="Password" />
-        <label for="floatingPassword">Password</label>
-      </div>
-
-      <div class="form-floating mb-3" data-aos="fade-down">
-        <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
-        <label for="floatingTextarea">Comments</label>
-      </div>
-      <div id="btn-primary" class="btn btn-primary" data-aos="fade-down">
-        Message
-      </div>
-    </div>
-
-    <!-- Last img -->
-
+    <!-- Last Image Section -->
     <div class="lastimg">
-      <img class="img-fluid" src="./Assets/Images/last img.jpg" alt="" data-aos="fade-down" />
+      <img class="img-fluid" src="./Assets/Images/last img.jpg" alt="Architectural masterpiece" data-aos="fade-down" />
     </div>
   </main>
+
+  <!-- Footer -->
   <footer>
-    <!-- place footer here -->
-    <p>&copy; 2025 All Rights Reserved.</p>
+    <div class="footer-content">
+      <p class="footer-copy">&copy; 2025 BR Architects. All Rights Reserved.</p>
+      <div class="footer-signature">
+        <span class="signature-prefix">Crafted with passion by</span>
+        <span id="typewriter" class="signature-name"></span>
+        <span id="cursor" class="typewriter-cursor">|</span>
+      </div>
+    </div>
   </footer>
-  <!-- Bootstrap JavaScript Libraries -->
+
+  <!-- Floating Badge -->
+  <div id="floatingBadge" class="floating-badge" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"
+      class="badge-icon">
+      <path
+        d="M12.146.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-10 10a.5.5 0 0 1-.168.11l-5 2a.5.5 0 0 1-.65-.65l2-5a.5.5 0 0 1 .11-.168l10-10zM11.207 2.5L13.5 4.793L14.793 3.5L12.5 1.207L11.207 2.5zm1.586 3L10.5 3.207l-6.5 6.5v1.793h1.793l6.5-6.5z" />
+    </svg>
+    <span class="badge-text">M. Aaman Butt</span>
+  </div>
+
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
     crossorigin="anonymous"></script>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
-    integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
-    crossorigin="anonymous"></script>
-
-  <!-- AOS Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+  <script src="script.js"></script>
 </body>
 
 </html>
